@@ -62,6 +62,22 @@
     {
       "source": "/esa/",
       "destination": "/esa/index.html"
+    },
+    {
+      "source": "/lock-the-house",
+      "destination": "/lock-the-house/index.html"
+    },
+    {
+      "source": "/lock-the-house/",
+      "destination": "/lock-the-house/index.html"
+    },
+    {
+      "source": "/lock-the-house/free",
+      "destination": "/lock-the-house/free/index.html"
+    },
+    {
+      "source": "/lock-the-house/free/",
+      "destination": "/lock-the-house/free/index.html"
     }
   ],
   "redirects": [
